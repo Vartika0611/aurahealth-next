@@ -399,7 +399,7 @@ export default function LandingClient() {
           <div className="reveal-stagger grid gap-6 sm:grid-cols-3">
             {TESTIMONIALS.map(({ quote, author, role, avatar, color }) => (
               <div key={author} className="testimonial-card rounded-3xl border border-white/10 bg-white/5 p-7 backdrop-blur-sm">
-                <div className="mb-4 text-teal-400 text-2xl">"</div>
+                <div className="mb-4 text-teal-400 text-2xl">&quot;</div>
                 <p className="text-white/80 text-sm leading-7 italic">{quote}</p>
                 <div className="mt-6 flex items-center gap-3">
                   <span className={`inline-flex h-10 w-10 items-center justify-center rounded-full text-xs font-bold ${color}`}>{avatar}</span>
@@ -452,7 +452,7 @@ export default function LandingClient() {
                 <div className="rounded-3xl bg-white p-8">
                   <h3 className="text-xl font-bold text-aura-ink">Ready to get started?</h3>
                   <p className="mt-2 text-sm text-aura-muted">
-                    Join thousands of patients who've taken control of their health with AuraHealth.
+                    Join thousands of patients who&apos;ve taken control of their health with AuraHealth.
                   </p>
                   <div className="mt-6 space-y-3">
                     <button
