@@ -1,11 +1,4 @@
-import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
-
-const plusJakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-plus-jakarta",
-});
 
 export const metadata = {
   title: "AuraHealth | Book a Consultation",
@@ -15,7 +8,15 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={plusJakarta.variable}>
+    <html lang="en">
+      <head>
+        {/* Loaded client-side at runtime, not at build time, so it doesn't
+            require network access during `next build`. */}
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        />
+      </head>
       <body className="font-sans antialiased bg-aura-bg text-aura-ink">{children}</body>
     </html>
   );
