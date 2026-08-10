@@ -8,7 +8,7 @@ import InactivityWarning from "@/components/InactivityWarning";
 
 const CALENDLY_URL =
   process.env.NEXT_PUBLIC_CALENDLY_URL ||
-  "https://calendly.com/aurahealth-demo/consultation";
+  "https://calendly.com/d/cffv-pzp-bkm/30-minute-meeting";
 
 // Calendly fires this event via window.postMessage when a booking completes
 const CALENDLY_SCHEDULED_EVENT = "calendly.event_scheduled";
