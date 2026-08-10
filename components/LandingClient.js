@@ -110,12 +110,13 @@ export default function LandingClient() {
 
   /* Pre-open modal when redirected back from a protected route */
   useEffect(() => {
-    if (!loadingUser && searchParams.get("auth") === "login") {
-      setInitialTab("login");
+    const authParam = searchParams.get("auth");
+    if (authParam === "login" || authParam === "signup") {
+      setInitialTab(authParam);
       setPendingNext(searchParams.get("next") || "/booking");
       setModalOpen(true);
     }
-  }, [loadingUser, searchParams]);
+  }, [searchParams]);
 
   /**
    * Open the auth modal.
