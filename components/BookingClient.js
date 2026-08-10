@@ -6,9 +6,7 @@ import { useRouter } from "next/navigation";
 import { useInactivityLogout } from "@/hooks/useInactivityLogout";
 import InactivityWarning from "@/components/InactivityWarning";
 
-const CALENDLY_URL =
-  process.env.NEXT_PUBLIC_CALENDLY_URL ||
-  "https://calendly.com/vartikaaa-1234/30min";
+const CALENDLY_URL = "https://calendly.com/d/cffv-pzp-bkm/30-minute-meeting";
 
 // Calendly fires this event via window.postMessage when a booking completes
 const CALENDLY_SCHEDULED_EVENT = "calendly.event_scheduled";
